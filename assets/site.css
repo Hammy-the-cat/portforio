@@ -711,5 +711,16 @@ footer .paw{color:var(--gold)}
 .ds-period .ds-metric+.ds-metric{border-left:1px solid var(--line)}
 .ds-period .ds-metric dd{font-size:clamp(2.5rem,5vw,3.8rem);margin:0}
 .ds-period .ds-metric dt{font-size:.62rem;letter-spacing:.13em}
-.ds-period .ds-countries{margin-top:1.4rem}.ds-ads{font-family:var(--mono);letter-spacing:.18em;font-size:.75rem;color:var(--gold);margin-top:1rem}
+.ds-period .ds-countries{margin-top:1.4rem}
+/* 広告費0円の見せ場 */
+.ds-ads{
+  margin:1.6rem auto 0;max-width:1000px;padding:1.7rem 1.2rem 1.6rem;text-align:center;
+  border:1px solid rgba(226,179,90,.5);border-radius:18px;
+  background:radial-gradient(ellipse at 50% 0%,rgba(226,179,90,.16),rgba(11,14,29,.25) 70%);
+}
+.ds-ads-label{font-family:var(--mono);font-size:.7rem;letter-spacing:.25em;text-transform:uppercase;color:var(--gold)}
+.ds-ads-zero{font-family:var(--display);font-weight:800;line-height:1.1;font-size:clamp(3rem,7vw,4.6rem);color:var(--gold);margin-top:.2rem}
+.ds-ads-reach{margin:.7rem auto 0;max-width:44em;text-wrap:balance;color:var(--text);font-size:clamp(.98rem,2.1vw,1.12rem);line-height:1.8}
+.ds-ads-reach b{font-family:var(--display);font-weight:800;color:var(--gold);font-size:1.35em;padding:0 .12em}
+.ds-ads+.ds-note{margin-top:1.4rem}
 @media(max-width:640px){.ds-periods{grid-template-columns:1fr;gap:1rem}.ds-period{padding:1.4rem .8rem}.ds-period .ds-metrics{max-width:100%}}
