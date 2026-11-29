@@ -32,7 +32,7 @@ a{color:inherit}
 
 /* ---------- auto-fit text（幅に収まるまで縮小） ---------- */
 [data-fit]{white-space:nowrap}
-[data-fit].fit-wrap{white-space:normal}
+[data-fit].fit-wrap{white-space:normal;overflow-wrap:anywhere}
 .app-head>div:not(.app-icon){min-width:0;flex:1}
 h2,.brand-sub{text-wrap:balance}
 
