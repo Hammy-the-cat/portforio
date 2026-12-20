@@ -378,6 +378,43 @@ h2 em{font-style:normal;color:var(--gold)}
 }
 .app-cta.outline:hover{border-color:var(--ab,var(--gold));color:var(--ab,var(--gold))}
 
+/* ---- MonoKitページ: 使い方動画のリンク ---- */
+.app-videos{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem;margin-top:1.1rem}
+.app-videos-label{font-size:.8rem;color:var(--text-dim);margin-right:.2rem}
+.app-videos-label::before{content:"▶";color:var(--ab,var(--gold));font-size:.7em;margin-right:.45em}
+.app-videos a{
+  font-size:.8rem;color:var(--moon);text-decoration:none;
+  border:1px solid var(--line);border-radius:999px;padding:.3rem .85rem;
+  transition:border-color .3s,color .3s;
+}
+.app-videos a:hover,.app-videos a:focus-visible{border-color:var(--ab,var(--gold));color:var(--ab,var(--gold))}
+
+/* ---- ポートフォリオ側: Hammy.English / えいごノート ---- */
+.english{background:linear-gradient(var(--ink),var(--indigo) 45%,var(--ink))}
+.english .lead{color:var(--text-dim);max-width:640px;margin-top:-2rem;margin-bottom:3rem}
+.en-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem}
+.en-card{
+  position:relative;display:flex;flex-direction:column;align-items:flex-start;text-decoration:none;
+  padding:1.9rem 1.7rem 1.7rem;border-radius:20px;
+  background:var(--indigo);border:1px solid var(--line);
+  transition:transform .5s cubic-bezier(.2,.8,.2,1),border-color .5s,box-shadow .5s;
+}
+.en-card:hover,.en-card:focus-visible{
+  transform:translateY(-8px);border-color:var(--eb,var(--gold));
+  box-shadow:0 22px 48px rgba(0,0,0,.5),0 0 32px -14px var(--eb,var(--gold));
+}
+.en-icon{
+  width:52px;height:52px;border-radius:14px;display:flex;align-items:center;justify-content:center;
+  background:rgba(255,255,255,.05);border:1px solid var(--line);margin-bottom:1.1rem;
+}
+.en-icon svg{width:26px;height:26px;fill:var(--eb,var(--gold));stroke:var(--eb,var(--gold))}
+.en-icon svg[fill="none"]{fill:none}
+.en-kind{font-family:var(--mono);font-size:.62rem;letter-spacing:.34em;text-transform:uppercase;color:var(--eb,var(--gold));margin-bottom:.45rem}
+.en-card h3{font-family:var(--display);font-size:1.35rem;color:var(--moon);letter-spacing:.04em;margin-bottom:.7rem}
+.en-card p{font-size:.93rem;color:var(--text-dim);margin:0 0 1.3rem;flex:1}
+.en-go{font-family:var(--mono);font-size:.72rem;letter-spacing:.16em;color:var(--moon);border-bottom:1px solid var(--eb,var(--gold));padding-bottom:.2rem}
+@media (max-width:640px){.en-grid{grid-template-columns:1fr}}
+
 /* ---- ポートフォリオ側: MonoKit 要約カード ---- */
 .mk-grid{
   display:flex;flex-wrap:wrap;justify-content:center;gap:1.1rem;
