@@ -413,6 +413,18 @@ h2 em{font-style:normal;color:var(--gold)}
 .en-card h3{font-family:var(--display);font-size:1.35rem;color:var(--moon);letter-spacing:.04em;margin-bottom:.7rem}
 .en-card p{font-size:.93rem;color:var(--text-dim);margin:0 0 1.3rem;flex:1}
 .en-go{font-family:var(--mono);font-size:.72rem;letter-spacing:.16em;color:var(--moon);border-bottom:1px solid var(--eb,var(--gold));padding-bottom:.2rem}
+/* ゲームのカード: 背景にゲーム画面を薄く敷く */
+.en-card.has-shot{overflow:hidden}
+.en-card.has-shot>*{position:relative;z-index:1}
+.en-card.has-shot>.en-shot{
+  position:absolute;inset:0;z-index:0;width:100%;height:100%;object-fit:cover;object-position:var(--shot-pos,center);
+  opacity:.34;filter:saturate(1.05) brightness(var(--shot-b,.8));
+  -webkit-mask-image:linear-gradient(100deg,rgba(0,0,0,.6),#000 70%);mask-image:linear-gradient(100deg,rgba(0,0,0,.6),#000 70%);
+  transition:opacity .6s,transform 1.2s cubic-bezier(.2,.8,.2,1);pointer-events:none;
+}
+.en-card.has-shot:hover>.en-shot,.en-card.has-shot:focus-visible>.en-shot{opacity:.46;transform:scale(1.04)}
+.en-card.has-shot h3,.en-card.has-shot p,.en-card.has-shot .en-kind{text-shadow:0 1px 10px rgba(8,10,24,.85)}
+.en-card.has-shot p{color:#c9cfe0}
 @media (max-width:640px){.en-grid{grid-template-columns:1fr}}
 
 /* ---- ポートフォリオ側: MonoKit 要約カード ---- */
